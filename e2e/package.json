@@ -9,9 +9,9 @@
     "captures": "playwright test --config playwright.captures.config.ts"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "1.56.1",
-    "@types/node": "^22.20.5",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.20.7",
     "qrcode-terminal": "0.12.0",
     "typescript": "~6.0.3"
   }
