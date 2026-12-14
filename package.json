@@ -24,8 +24,8 @@
     "banc-ia": "cd supabase/functions && deno run --allow-read --allow-write --allow-env --allow-net _banc-ia/banc.ts"
   },
   "devDependencies": {
-    "deno": "2.9.6",
-    "prettier": "^3.9.9",
-    "supabase": "^2.119.0"
+    "deno": "2.9.9",
+    "prettier": "^3.10.2",
+    "supabase": "^2.122.1"
   }
 }
